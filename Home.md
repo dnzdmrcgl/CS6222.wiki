@@ -1,0 +1,1 @@
+Welcome to the CS6222 wiki!
